@@ -11,10 +11,12 @@ const icons = {
 
 type SocialLinksProps = {
   links: SocialLink[];
+  /** Icon size in px. */
+  size?: number;
   className?: string;
 };
 
-export function SocialLinks({ links, className }: SocialLinksProps) {
+export function SocialLinks({ links, size = 28, className }: SocialLinksProps) {
   return (
     <ul className={cx(styles.list, className)}>
       {links.map(({ platform, label, href }) => {
@@ -22,7 +24,7 @@ export function SocialLinks({ links, className }: SocialLinksProps) {
         return (
           <li key={platform}>
             <a href={href} target="_blank" rel="noopener noreferrer" aria-label={label} className={styles.link}>
-              <Icon size={28} />
+              <Icon size={size} />
             </a>
           </li>
         );
