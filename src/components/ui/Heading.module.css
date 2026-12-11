@@ -1,0 +1,21 @@
+.heading {
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.sm { font-size: var(--text-lg); }
+.md { font-size: var(--text-xl); }
+.lg { font-size: var(--text-2xl); }
+.xl { font-size: var(--text-3xl); font-weight: 800; }
+.display { font-size: var(--text-display); font-weight: 800; line-height: 1.1; }
+
+.default { color: var(--color-text); }
+.muted { color: var(--color-text-muted); }
+.accent-1 { color: var(--color-accent-1); }
+.accent-2 { color: var(--color-accent-2); }
+.accent-3 { color: var(--color-accent-3); }
+.gradient {
+  background: linear-gradient(to right, var(--color-accent-1), var(--color-accent-3));
+  background-clip: text;
+  color: transparent;
+}

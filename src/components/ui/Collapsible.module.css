@@ -1,0 +1,29 @@
+.summary {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  cursor: pointer;
+  list-style: none;
+}
+
+.summary::-webkit-details-marker {
+  display: none;
+}
+
+.summaryContent {
+  flex: 1;
+  min-width: 0;
+}
+
+.chevron {
+  flex-shrink: 0;
+  transition: transform var(--transition);
+}
+
+.details[open] .chevron {
+  transform: rotate(180deg);
+}
+
+.body {
+  padding-top: var(--space-3);
+}

@@ -1,0 +1,26 @@
+.card {
+  height: 100%;
+  gap: var(--space-3);
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.icon {
+  flex-shrink: 0;
+  color: var(--color-text-subtle);
+  transition: color var(--transition);
+}
+
+.card:hover .icon {
+  color: var(--color-text);
+}
+
+/* Grows to fill spare height so tags line up across cards in a row. */
+.description {
+  flex: 1;
+}
