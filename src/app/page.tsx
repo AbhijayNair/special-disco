@@ -1,5 +1,5 @@
 import { Container } from "@/components/ui";
-import { Navbar } from "@/components/layout";
+import { Footer, Navbar } from "@/components/layout";
 import { AboutSection, ExperienceSection, ProjectsSection } from "@/components/sections";
 
 export default function Home() {
@@ -13,6 +13,7 @@ export default function Home() {
           <ProjectsSection />
         </Container>
       </main>
+      <Footer />
     </>
   );
 }
