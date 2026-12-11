@@ -1,0 +1,8 @@
+.section {
+  padding-block: var(--space-12);
+}
+
+.title {
+  margin-bottom: var(--space-8);
+  text-align: center;
+}
